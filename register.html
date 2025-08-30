@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register - Online Book Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+    <div style="display:flex; align-items:center;">
+       <img src="images/LOGO.webp" alt="Logo">
+        <div class="title">
+            <h1>📚 Novel Book Store</h1>
+            <p>Register Page</p>
+        </div>
+    </div>
+</div>
+
+<div class="navbar">
+    <a href="index.html">HOME</a>
+    <a href="login.html">LOGIN</a>
+    <a href="register.html">REGISTER</a>
+    <a href="catalogue.html">CATALOGUE</a>
+</div>
+
+<div class="content">
+<div class="main">
+    <h2>Register New Account</h2>
+    <form onsubmit="return registerUser(event)">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="text" placeholder="Username" required>
+        <input type="password" placeholder="Password" required>
+        <select required>
+            <option value="">Select Course</option>
+            <option value="cs">Computer Science</option>
+            <option value="it">Information Tech</option>
+            <option value="ee">Electrical</option>
+        </select>
+        <button type="submit">Register</button>
+    </form>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

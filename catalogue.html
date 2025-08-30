@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Catalogue - Online Book Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+    <div style="display:flex; align-items:center;">
+       <img src="images/LOGO.webp" alt="College Logo">
+        <div class="title">
+            <h1>📚 Novel Book Store</h1>
+            <p>Catalogue Page</p>
+        </div>
+    </div>
+</div>
+
+<div class="navbar">
+    <a href="index.html">HOME</a>
+    <a href="login.html">LOGIN</a>
+    <a href="register.html">REGISTER</a>
+    <a href="catalogue.html">CATALOGUE</a>
+</div>
+
+<div class="content">
+    <div class="sidebar">
+        <h3>Filter by Subject</h3>
+        <a href="#" onclick="filterBooks('PHP')">PHP</a>
+        <a href="#" onclick="filterBooks('Data Science')">Data Science</a>
+        <a href="#" onclick="filterBooks('Data Structure')">Data Structure</a>
+        <a href="#" onclick="filterBooks('Web Technology')">Web Technology</a>
+        <a href="#" onclick="filterBooks('My SQL')">My SQL</a>
+        <a href="#" onclick="filterBooks('C++')">C++</a>
+    </div>
+
+    <div class="main" id="catalogue">
+        <h2>Available Books</h2>
+        <div id="book-list">
+            <p>Click on a subject to view available books.</p>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
